@@ -36,7 +36,7 @@ SPLA is a sophisticated **Agentic AI** application built for the Saudi oil and g
 ## 🚀 How to Run
 1. **Clone the repository:**
    ```bash
-   git clone [Your-Repo-Link]
+   git clone https://github.com/ABUALHUSSEIN/saudi-petro-logistics-ai.git
    cd saudi-petro-logistics-ai
    
 ## 📂 Project Structure
